@@ -1,0 +1,333 @@
+{
+  "biblioteca": {
+    "nombre": "Biblioteca Audiovisuales Universidad",
+    "version": "1.0",
+    "ultima_actualizacion": "2025-08-05",
+    "total_recursos": 20
+  },
+  "recursos": [
+    {
+      "id": 1,
+      "titulo": "¿Qué es la filosofía?",
+      "autor": "Gilles Deleuze, Félix Guattari",
+      "categoria": "Libros",
+      "año": 1993,
+      "descripcion": "Obra fundamental donde Deleuze y Guattari exploran la naturaleza de la filosofía, diferenciándola de la ciencia y el arte",
+      "estado": "disponible",
+      "ubicacion": "Estante A-12",
+      "idioma": "Español",
+      "editorial": "Editorial Anagrama",
+      "isbn": 9788433913647,
+      "paginas": 224
+    },
+    {
+      "id": 2,
+      "titulo": "Todos x Hebe",
+      "autor": " Varios autores",
+      "categoria": " Libros",
+      "año": 2017,
+      "descripcion": " Libro homenaje a Hebe de Bonafini, presidenta de las Madres de Plaza de Mayo. Reúne testimonios, cartas y reflexiones sobre su vida y lucha por los derechos humanos",
+      "estado": "disponible",
+      "ubicacion": " Estante C-20",
+      "idioma": " Español",
+      "editorial": " Madres de Plaza de Mayo",
+      "isbn": 9789871231768,
+      "paginas": 280
+    },
+    {
+      "id": 3,
+      "titulo": "El abuso de la belleza",
+      "autor": " Arthur C. Danto",
+      "categoria": " Libros",
+      "año": 2005,
+      "descripcion": " Danto examina cómo el concepto de belleza ha sido utilizado y malinterpretado en el arte contemporáneo. Analiza la relación entre estética y política",
+      "estado": "disponible",
+      "ubicacion": " Estante B-8",
+      "idioma": " Español",
+      "editorial": " Paidós Estética",
+      "isbn": 9788449317378,
+      "paginas": 192
+    },
+    {
+      "id": 4,
+      "titulo": "Escribir para televisión",
+      "autor": " Pablo Dimaggio",
+      "categoria": " Libros",
+      "año": 2010,
+      "descripcion": " Manual práctico sobre escritura de guiones para televisión argentina. Aborda estructura narrativa, desarrollo de personajes y formatos televisivos",
+      "estado": "disponible",
+      "ubicacion": " Estante D-12",
+      "idioma": " Español",
+      "editorial": " La Crujía",
+      "isbn": 9789876010542,
+      "paginas": 256
+    },
+    {
+      "id": 5,
+      "titulo": "Cultura audiovisual digital",
+      "autor": " Andrew Darley",
+      "categoria": " Libros",
+      "año": 2002,
+      "descripcion": " Darley analiza el impacto de las tecnologías digitales en la cultura visual contemporánea. Examina videojuegos, efectos especiales y nuevas formas de expresión audiovisual",
+      "estado": "disponible",
+      "ubicacion": " Estante A-25",
+      "idioma": " Español",
+      "editorial": " Paidós",
+      "isbn": 9788449312298,
+      "paginas": 304,
+      "temas": [
+        "audiovisual",
+        "digital"
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "La imagen-movimiento. Estudios sobre cine 1",
+      "autor": " Gilles Deleuze",
+      "categoria": " Libros",
+      "año": 1984,
+      "descripcion": " Primera parte de la monumental obra de Deleuze sobre filosofía del cine. Analiza la imagen cinematográfica como imagen-movimiento, explorando conceptos bergsionianos aplicados al séptimo arte",
+      "estado": "disponible",
+      "ubicacion": " Estante B-15",
+      "idioma": " Español",
+      "editorial": " Paidós",
+      "isbn": 9788475093086,
+      "paginas": 280,
+      "temas": [
+        "cine"
+      ]
+    },
+    {
+      "id": 7,
+      "titulo": "El jugador",
+      "autor": " Fiódor Dostoievski",
+      "categoria": " Libros",
+      "año": 1866,
+      "descripcion": " Novela semiautobiográfica de Dostoievski sobre la adicción al juego. Narra la obsesión destructiva del protagonista por la ruleta, explorando la psicología humana",
+      "estado": "disponible",
+      "ubicacion": " Estante F-8",
+      "idioma": " Español",
+      "editorial": " Alianza Editorial",
+      "isbn": 9788420633547,
+      "paginas": 184
+    },
+    {
+      "id": 8,
+      "titulo": "Cine, arte del presente",
+      "autor": " Serge Daney",
+      "categoria": " Libros",
+      "año": 2004,
+      "descripcion": " Recopilación de ensayos fundamentales del crítico francés Serge Daney. Reflexiona sobre el cine contemporáneo, la crítica cinematográfica y la relación entre cine y televisión",
+      "estado": "disponible",
+      "ubicacion": " Estante C-10",
+      "idioma": " Español",
+      "editorial": " Santiago Arcos Editor",
+      "isbn": 9789871240030,
+      "paginas": 368,
+      "temas": [
+        "cine"
+      ]
+    },
+    {
+      "id": 9,
+      "titulo": "El artista, El hombre de al lado, El ciudadano ilustre",
+      "autor": " Gastón Duprat, Mariano Cohn",
+      "categoria": " Libros",
+      "año": 2017,
+      "descripcion": " Compilación de tres guiones cinematográficos de Duprat y Cohn. Incluye los libretos completos con notas de producción y reflexiones sobre el proceso creativo",
+      "estado": "disponible",
+      "ubicacion": " Estante D-18",
+      "idioma": " Español",
+      "editorial": " Paidós",
+      "isbn": 9789501296846,
+      "paginas": 425,
+      "temas": [
+        "cine"
+      ]
+    },
+    {
+      "id": 10,
+      "titulo": "Formas de la memoria. Notas sobre el documental argentino reciente",
+      "autor": "Gabriel D'Iorio, Laura Galazzi, Guadalupe Lucero (Coordinadores)",
+      "categoria": "Libros",
+      "año": 2012,
+      "descripcion": "Análisis sobre las formas de la memoria a partir de documentales argentinos de la última década, explorando las relaciones entre arte, cultura y política, verdad, ficción y realidad, historia, memoria y olvido en el cine documental",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "IUNA Audiovisual",
+      "paginas": 188,
+      "temas": [
+        "cine",
+        "historia"
+      ]
+    },
+    {
+      "id": 11,
+      "titulo": "Formas de la memoria. Notas sobre el documental argentino reciente",
+      "autor": "Gabriel D'Iorio, Laura Galazzi, Guadalupe Lucero (Coordinadores)",
+      "categoria": "Libros",
+      "año": 2012,
+      "descripcion": "Análisis sobre las formas de la memoria a partir de documentales argentinos de la última década, explorando las relaciones entre arte, cultura y política, verdad, ficción y realidad, historia, memoria y olvido en el cine documental",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "IUNA Audiovisuales",
+      "temas": [
+        "cine",
+        "historia"
+      ]
+    },
+    {
+      "id": 12,
+      "titulo": "Manual del video aficionado",
+      "autor": "David Cheshire",
+      "categoria": "Libros",
+      "año": 1986,
+      "descripcion": "Primera guía ilustrada completa para explicar lo que es el video, cómo funciona y cómo sacar el máximo provecho de sus posibilidades. Guía fundamental tanto para los aficionados como para los entusiastas",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "CEAC",
+      "isbn": 9788432916014,
+      "paginas": 224
+    },
+    {
+      "id": 13,
+      "titulo": "Cinematógrafos",
+      "autor": "Edgardo Cozarinsky",
+      "categoria": "Libros",
+      "año": 2010,
+      "descripcion": "Compilación de textos críticos sobre cine argentino e internacional. Reúne una treintena de ensayos sobre películas clásicas y contemporáneas, divididos en secciones temáticas",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "BAFICI",
+      "paginas": 176,
+      "temas": [
+        "cine"
+      ]
+    },
+    {
+      "id": 14,
+      "titulo": "Bestiario",
+      "autor": "Julio Cortázar",
+      "categoria": "Libros",
+      "año": 1965,
+      "descripcion": "Primer libro de cuentos de Julio Cortázar publicado con su auténtico nombre. Contiene ocho relatos que exploran lo sobrenatural en situaciones cotidianas y renovó el género fantástico en la literatura argentina",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "Sudamericana",
+      "paginas": 165
+    },
+    {
+      "id": 15,
+      "titulo": "Estética del cine",
+      "autor": "Dominique Chateau",
+      "categoria": "Libros",
+      "año": 2017,
+      "descripcion": "Estudio que examina el cine como fenómeno estético particular sujeto a las particularidades de la estética general. Balance que intenta recuperar a la estética general como parte fundante del cine y confrontarla con el cuestionamiento particular del lenguaje cinematográfico",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "La Marca Editora",
+      "isbn": 9789508891945,
+      "temas": [
+        "cine"
+      ]
+    },
+    {
+      "id": 16,
+      "titulo": "El film y su espectador",
+      "autor": "Francesco Casetti",
+      "categoria": "Libros",
+      "año": 1989,
+      "descripcion": "Análisis de cómo el espectador cinematográfico se constituye en espectador sobre la base de las estrategias activadas por el film. Examina la relación entre el filme y quien lo observa como componente fundamental del juego cinematográfico",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "Cátedra",
+      "isbn": 9788437608273,
+      "temas": [
+        "cine"
+      ]
+    },
+    {
+      "id": 17,
+      "titulo": "Entre dibujos, marionetas y píxeles",
+      "autor": "Germán Cáceres",
+      "categoria": "Libros",
+      "año": 2004,
+      "descripcion": "Sin descripción disponible",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "La Crujía"
+    },
+    {
+      "id": 18,
+      "titulo": "El espíritu de la ópera. La exaltación de las pasiones humanas",
+      "autor": "Marie-France Castarède",
+      "categoria": "Libros",
+      "año": 2025,
+      "descripcion": "La ópera es un arte que activa todos nuestros procesos mentales. La acción dramática que captamos intelectualmente es la invocación de un sentimiento más profundo y emotivo, pues la música y la voz se dirigen a nuestro inconsciente",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "Paidós",
+      "isbn": 9788449314520
+    },
+    {
+      "id": 19,
+      "titulo": "The End. Práctica del guión cinematográfico",
+      "autor": "Jean-Claude Carrière, Pascal Bonitzer",
+      "categoria": "Libros",
+      "año": 1991,
+      "descripcion": "Manual sobre la escritura de guiones cinematográficos que aborda desde aspectos técnicos hasta creativos del oficio del guionista. Guía práctica para el desarrollo del guión cinematográfico",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "Paidós",
+      "temas": [
+        "cine"
+      ]
+    },
+    {
+      "id": 20,
+      "titulo": "Cómo analizar un film",
+      "autor": "Francesco Casetti, Federico Di Chio",
+      "categoria": "Libros",
+      "año": 1991,
+      "descripcion": "Método de base para el análisis de los films y, más en general, de los textos audiovisuales. Sugiere cómo plantear el trabajo, de qué instrumentos valerse y qué objetivos perseguir en el análisis cinematográfico",
+      "estado": "disponible",
+      "ubicacion": "Por definir",
+      "idioma": "Español",
+      "editorial": "Paidós",
+      "isbn": 9788449320200,
+      "paginas": 278,
+      "temas": [
+        "audiovisual",
+        "cine"
+      ]
+    }
+  ],
+  "categorias": [
+    {
+      "nombre": "Libros",
+      "descripcion": "Textos académicos y de referencia",
+      "icono": "📚"
+    },
+    {
+      "nombre": " Libros",
+      "descripcion": "Recursos diversos",
+      "icono": "📄"
+    }
+  ],
+  "configuracion": {
+    "dias_prestamo": 15,
+    "max_renovaciones": 2,
+    "multa_por_dia": 0.5,
+    "recursos_por_usuario": 3
+  }
+}
